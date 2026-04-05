@@ -1,0 +1,18 @@
+{
+  "name": "aseprite-ppm-example",
+  "displayName": "PPM Format",
+  "description": "An example extension that reads a subset of the PPM format.",
+  "version": "0.1",
+  "author": { "name": "Christian Kaiser",
+              "email": "info@ckaiser.com.ar",
+              "url": "https://ckaiser.com.ar/" },
+  "contributors": [ ],
+  "publisher": "ckaiser",
+  "license": "CC-BY-4.0",
+  "categories": [ "Scripts" ],
+  "contributes": {
+    "scripts": [
+        { "path": "./main.lua" }
+    ]
+  }
+}
